@@ -2,7 +2,8 @@
 
 ## 1. Logo del equipo
 
-![alt text](image.png)
+<img width="720" height="202" alt="image" src="https://github.com/user-attachments/assets/ce54dfe1-ef5f-4c5b-8b95-5f358fbaf1a3" />
+
 
 
 Nombre del equipo:GameVault
