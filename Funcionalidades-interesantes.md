@@ -10,12 +10,12 @@ El cliente puede buscar un juego escribiendo parte del título y combinar ese te
 
 | Qué | Dónde |
 |---|---|
-| Construcción del query con filtros | `app/Http/Controllers/VideoJuegoController.php`, **línea 12** (`index`) |
-| Búsqueda por título (`LIKE`) | `app/Http/Controllers/VideoJuegoController.php`, **línea 36** |
+| Controlador que aplica los filtros | `app/Http/Controllers/VideoJuegoController.php`, **línea 15** (`index`) |
+| Filtros y búsqueda (`scopeFiltrar`) | `app/Models/VideoJuego.php`, **línea 105** |
 | Formulario de búsqueda y filtros | `resources/views/videojuegos/index.blade.php`, **línea 27** |
 | Ruta | `routes/web.php`, ruta `videojuegos.index` |
 
-**Por qué es interesante:** la consulta se arma condicionalmente con `when`/`filled` en vez de escribir cuatro consultas distintas, y solo se ejecuta contra MySQL una vez, ya paginada.
+**Por qué es interesante:** la consulta se arma condicionalmente con `when` dentro de un scope del modelo, en vez de escribir cuatro consultas distintas en el controlador, y solo se ejecuta contra MySQL una vez, ya paginada.
 
 ---
 
@@ -60,13 +60,13 @@ La relación es **uno a uno**: un videojuego tiene a lo sumo una ficha de requis
 | Qué | Dónde |
 |---|---|
 | Controlador de administración | `app/Http/Controllers/Admin/RequisitosMinimosPcController.php`, **línea 21** (`index`) |
-| Filtro de videojuegos disponibles | `app/Http/Controllers/Admin/RequisitosMinimosPcController.php`, **línea 97** (`videojuegosSinRequisitos`) |
+| Filtro de videojuegos disponibles | `app/Models/VideoJuego.php`, **línea 116** (`scopeSinRequisitos`) |
 | Relación `hasOne` | `app/Models/VideoJuego.php`, **línea 73** (`requisitosMinimosPC`) |
 | Visualización en la ficha pública | `resources/views/videojuegos/show.blade.php`, **línea 55** |
 | Formulario de administración | `resources/views/admin/requisitos/_form.blade.php` |
 | Rutas | `routes/web.php`, **línea 92** |
 
-**Por qué es interesante:** la restricción 1:1 se aplica en tres niveles a la vez: `whereDoesntHave` en el selector, `unique` en la validación del request y la relación `hasOne` del modelo. Así, ni por la interfaz ni enviando el formulario a mano se puede duplicar una ficha. Al editar, el método privado vuelve a incluir el videojuego actual en el selector para que el formulario no se quede sin opción válida.
+**Por qué es interesante:** la restricción 1:1 se aplica en tres niveles a la vez: `whereDoesntHave` en el selector, `unique` en la validación del request y la relación `hasOne` del modelo. Así, ni por la interfaz ni enviando el formulario a mano se puede duplicar una ficha. Al editar, el scope vuelve a incluir el videojuego actual en el selector para que el formulario no se quede sin opción válida.
 
 _Autor: Juanes Peña_
 
