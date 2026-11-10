@@ -4,8 +4,6 @@ En GameVault el formato del código no se discute en las revisiones: lo decide u
 
 La regla de fondo: si Pint reformatea tu archivo, tu archivo estaba mal. Si Pint no dice nada, no hay discusión de estilo posible en el pull request.
 
-
-
 ## Configuración del proyecto
 
 El archivo `pint.json` va en la raíz del repositorio:
@@ -62,16 +60,15 @@ Estas son responsabilidad de quien escribe el código y se revisan en el pull re
 | Vista Blade | `snake_case` o minúscula; partials con guion bajo | `index.blade.php`, `_form.blade.php` |
 | Clave de idioma | `snake_case` descriptivo | `messages.wishlist_added` |
 
-
 ### Formato de las validaciones
 
 Siempre en **array**, nunca en string con pipes:
 
-
-
+```php
+// Así sí
 'nombre' => ['required', 'string', 'max:255', 'unique:categorias,nombre'],
 
-
+// Así no
 'nombre' => 'required|string|max:255|unique:categorias,nombre',
 ```
 

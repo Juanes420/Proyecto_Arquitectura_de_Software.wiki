@@ -1,17 +1,31 @@
 # Pantallazos
 
-Capturas de las tres secciones más importantes de GameVault.
+Capturas de las secciones principales de GameVault, tomadas sobre la versión actual de la aplicación.
 
+## 1. Inicio
 
-## 1. Catálogo público con búsqueda y filtros
+Carrusel de destacados y los juegos recién llegados.
 
-![alt text](image-1.png)
+![Página de inicio](captura-inicio.jpg)
 
-## 2. Ficha de detalle del videojuego
+## 2. Catálogo con búsqueda y filtros
 
-![alt text](image-2.png)
+![Catálogo](captura-catalogo.jpg)
 
-## 3. Panel de administración
+## 3. Ficha del videojuego
 
+Carátula, precio, compra directa o al carrito, descripción y DLC.
 
-![alt text](image-3.png)
+![Ficha del videojuego](captura-ficha.jpg)
+
+## 4. DLC
+
+![DLC](captura-dlc.jpg)
+
+## 5. Tarjetas de regalo
+
+![Tarjetas de regalo](captura-tarjetas.jpg)
+
+## 6. Panel de administración
+
+![Panel de administración](captura-admin.jpg)

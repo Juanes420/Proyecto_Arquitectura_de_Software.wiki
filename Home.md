@@ -1,8 +1,13 @@
-# 🎮 GameVault
+<img src="logo-gamevault.svg" alt="GameVault" width="280">
 
-GameVault es una tienda virtual de videojuegos desarrollada en Laravel 12 + MySQL. La aplicación tiene dos secciones claramente separadas: un catálogo público donde el cliente explora, filtra, reseña y guarda videojuegos en su lista de deseos, y un panel de administración donde se gestionan los datos del negocio mediante CRUDs.
+GameVault es una tienda virtual de videojuegos, DLC y tarjetas de regalo, hecha en Laravel 12. Tiene dos partes separadas:
 
-Proyecto del curso **Arquitectura de Software** — Universidad EAFIT.
+- **Tienda pública.** El cliente explora el catálogo, filtra, lee y escribe reseñas, guarda juegos en su lista de deseos y compra con un carrito.
+- **Panel de administración.** Ahí se gestionan los datos del negocio mediante CRUDs.
+
+Proyecto del curso **Arquitectura de Software**, Universidad EAFIT.
+
+**Aplicación desplegada:** https://proyecto-arquitectura-de-software.onrender.com
 
 ---
 
@@ -10,24 +15,27 @@ Proyecto del curso **Arquitectura de Software** — Universidad EAFIT.
 
 | Integrante | Rol | Responsabilidades |
 |---|---|---|
-| Juan José Acevedo Otálvaro | Arquitecto | Skeleton del proyecto, migraciones, modelos, autenticación, CRUD de VideoJuegos, catálogo público, reseñas, layouts, i18n |
-| Juanes Peña | Desarrollador | CRUD de Categorías, gestión de Requisitos Mínimos PC, Lista de deseos (Wishlist) |
-| Juan David Bedoya | Desarrollador | CRUD de Tarjetas, Pedidos y Detalle de Pedido |
+| Juan José Acevedo Otálvaro | Arquitecto | Esqueleto del proyecto, migraciones, modelos, autenticación, CRUD de videojuegos, catálogo público, reseñas, layouts, idiomas, carrito y despliegue |
+| Juan Esteban Peña Rojas | Desarrollador | CRUD de categorías, requisitos mínimos de PC, lista de deseos |
+| Juan David Bedoya Cantor | Desarrollador | CRUD de tarjetas de regalo, pedidos y detalle de pedido |
 
 ---
 
-## Páginas del wiki
+## Páginas de la wiki
 
-- **[Entregable](Entregable)** — logo del equipo, modelo verbal, diagrama de clases y diagrama de arquitectura MVC.
-- **[Guía de estilo de programación](Guia-de-estilo-de-programacion)** — cómo se formatea el código y cómo usar Laravel Pint.
-- **[Reglas de programación](Reglas-de-programacion)** — reglas obligatorias por capa (rutas, controladores, modelos, vistas, migraciones, idiomas, Git).
-- **[Funcionalidades interesantes](Funcionalidades-interesantes)** — las 4 funcionalidades no-CRUD y el archivo y línea exactos donde están implementadas.
-- **[Pantallazos](Pantallazos)** — capturas de las secciones principales de la aplicación.
+| Página | Contenido |
+|---|---|
+| [Entregable](Entregable) | Logo, modelo verbal, diagrama de clases y diagrama de arquitectura MVC. |
+| [Guía de estilo de programación](Guia-de-estilo-de-programacion) | Cómo se formatea el código y cómo usar Laravel Pint. |
+| [Reglas de programación](Reglas-de-programacion) | Reglas obligatorias por capa: rutas, controladores, modelos, vistas, migraciones, idiomas y Git. |
+| [Funcionalidades interesantes](Funcionalidades-interesantes) | Las funcionalidades que van más allá del CRUD y el archivo y la línea donde están. |
+| [Pantallazos](Pantallazos) | Capturas de las secciones principales de la aplicación. |
 
+---
 
 ## Credenciales de prueba
 
-| Rol | Email | Contraseña |
+| Rol | Correo | Contraseña |
 |---|---|---|
 | Administrador | `admin@gamevault.com` | `password` |
-| Cliente | ver usuarios generados por `DatabaseSeeder` | `password` |
+| Cliente | Usuarios generados por `DatabaseSeeder` | `password` |
